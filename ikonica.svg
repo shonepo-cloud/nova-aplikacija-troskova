@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Background -->
+  <rect width="512" height="512" rx="110" fill="#0f1117"/>
+  
+  <!-- House body -->
+  <rect x="136" y="260" width="240" height="190" rx="12" fill="#1e2130"/>
+  
+  <!-- Roof -->
+  <polygon points="256,80 96,270 416,270" fill="#2563eb"/>
+  <polygon points="256,80 116,270 396,270" fill="#3b82f6"/>
+  
+  <!-- Door -->
+  <rect x="210" y="340" width="92" height="110" rx="10" fill="#0f1117"/>
+  <circle cx="289" cy="398" r="7" fill="#2563eb"/>
+  
+  <!-- Left window -->
+  <rect x="152" y="295" width="68" height="58" rx="8" fill="#0f1117"/>
+  <line x1="186" y1="295" x2="186" y2="353" stroke="#1e2130" stroke-width="4"/>
+  <line x1="152" y1="324" x2="220" y2="324" stroke="#1e2130" stroke-width="4"/>
+  <!-- window glow -->
+  <rect x="153" y="296" width="32" height="27" rx="4" fill="#2563eb" opacity="0.3"/>
+  <rect x="187" y="296" width="32" height="27" rx="4" fill="#2563eb" opacity="0.15"/>
+  
+  <!-- Right window -->
+  <rect x="292" y="295" width="68" height="58" rx="8" fill="#0f1117"/>
+  <line x1="326" y1="295" x2="326" y2="353" stroke="#1e2130" stroke-width="4"/>
+  <line x1="292" y1="324" x2="360" y2="324" stroke="#1e2130" stroke-width="4"/>
+  <rect x="293" y="296" width="32" height="27" rx="4" fill="#2563eb" opacity="0.3"/>
+  <rect x="327" y="296" width="32" height="27" rx="4" fill="#2563eb" opacity="0.15"/>
+  
+  <!-- Chimney -->
+  <rect x="330" y="110" width="38" height="90" rx="6" fill="#1e2130"/>
+  
+  <!-- RSD coin badge -->
+  <circle cx="390" cy="155" r="52" fill="#0f1117"/>
+  <circle cx="390" cy="155" r="46" fill="#16a34a"/>
+  <text x="390" y="168" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="38" font-weight="900" fill="#fff">₽</text>
+</svg>
